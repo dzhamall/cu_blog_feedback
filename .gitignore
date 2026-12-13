@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets and trained artifacts (keep directory placeholders)
+/blogfeedback.zip
+/blogfeedback/
+data/**
+!data/**/
+!data/**/.gitkeep
+models/**
+!models/**/
+!models/**/.gitkeep
+*.pkl
+*.pickle
+*.joblib
+*.cbm
+
+# Experiment outputs
+mlruns/
+mlartifacts/
+wandb/
+catboost_info/
+*.log
+
+# VS Code
+.vscode/
+*.code-workspace
+.history/
+.vscode-test/
+.vscode-test-web/
+
+# Other editors / operating systems
+.DS_Store
+._*
+Thumbs.db
+.idea/
+*.swp
