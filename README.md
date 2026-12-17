@@ -6,9 +6,11 @@
 
 ## Запуск JupyterLab
 
-Выполните команды из корня репозитория в активированном виртуальном окружении Python.
+Из корня репозитория выполните:
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m jupyterlab
 ```

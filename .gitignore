@@ -25,10 +25,7 @@ htmlcov/
 
 # Datasets and trained artifacts (keep directory placeholders)
 /blogfeedback.zip
-/blogfeedback/
-data/**
-!data/**/
-!data/**/.gitkeep
+blogfeedback/
 models/**
 !models/**/
 !models/**/.gitkeep
